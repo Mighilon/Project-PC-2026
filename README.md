@@ -1,3 +1,5 @@
+Note: The source was build in Ubuntu, so I don't know if it works on Windows.
+
 W - forward
 S - down
 A - left
